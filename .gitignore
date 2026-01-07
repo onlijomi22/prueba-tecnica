@@ -30,3 +30,4 @@ Thumbs.db
 # Archivos de base de datos H2 (si usas en modo archivo)
 *.h2.db
 *.mv.db
+/.metadata/
